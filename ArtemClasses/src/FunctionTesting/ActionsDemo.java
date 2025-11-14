@@ -72,7 +72,7 @@ public class ActionsDemo {
         System.out.println("Right-clicked");
       
         
-        //driver.close();
+        driver.close();
         
 	}
 

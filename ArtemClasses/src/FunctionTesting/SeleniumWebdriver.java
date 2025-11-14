@@ -28,7 +28,7 @@ System.out.println("Hello Team, Welcome to Selenium Learning");
 		options.addArguments("--start-maximized");
 		WebDriver newDriver = new ChromeDriver(options);
 		System.out.println("Second way :- browser opened successfully");
-		newDriver.close();
+		
 
 	}
 
