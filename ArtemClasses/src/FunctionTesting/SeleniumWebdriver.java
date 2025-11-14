@@ -1,5 +1,7 @@
 package FunctionTesting;
 
+import java.sql.Driver;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
@@ -26,6 +28,7 @@ System.out.println("Hello Team, Welcome to Selenium Learning");
 		options.addArguments("--start-maximized");
 		WebDriver newDriver = new ChromeDriver(options);
 		System.out.println("Second way :- browser opened successfully");
+		newDriver.close();
 
 	}
 
